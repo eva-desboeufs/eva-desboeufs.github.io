@@ -3,6 +3,13 @@
    Couleurs et polices modifiables dans :root ci-dessous.
    ========================================================= */
 
+/* Police du nom (écriture cursive) : fichier dans assets/fonts/ */
+@font-face {
+  font-family: "Brittany Signature";
+  src: url("../fonts/BrittanySignature.ttf") format("truetype");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+
 :root {
   --black: #000;
   --white: #fff;
@@ -14,7 +21,7 @@
 
   --font-title: "Anton", "Bebas Neue", Impact, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-script: "Mrs Saint Delafield", "Brush Script MT", cursive;
+  --font-script: "Brittany Signature", "Mrs Saint Delafield", "Brush Script MT", cursive;
 
   --gutter: clamp(16px, 5vw, 64px);
   --max: 1280px;
@@ -149,15 +156,15 @@ a:focus-visible, button:focus-visible {
 .hero__title { position: relative; display: inline-block; }
 .signature {
   font-family: var(--font-script); color: var(--orange);
-  font-size: clamp(64px, 13vw, 200px); line-height: 1.6; font-weight: 400;
+  font-size: clamp(44px, 13vw, 200px); line-height: 1.6; font-weight: 400;
   display: block; padding: 0 .3em 0 .1em;
-  position: absolute; left: 12%; bottom: -.8em;
+  position: absolute; left: 12%; bottom: -.95em;
   text-shadow: 0 2px 18px rgba(0,0,0,.6);
   white-space: nowrap; transform: rotate(-6deg); transform-origin: left;
   pointer-events: none;
 }
 .hero__lead {
-  margin: clamp(56px, 8vw, 110px) 0 0; max-width: 34em;
+  margin: clamp(80px, 11vw, 150px) 0 0; max-width: 34em;
   font-size: clamp(18px, 1.6vw + 8px, 24px); line-height: 1.45;
 }
 .hero__status {
