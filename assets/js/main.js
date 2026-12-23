@@ -185,7 +185,7 @@
   set(".hero__bg", "data-speed", ["0.4"]);
   set(".hero__title .title-xl", "data-speed", ["-0.12"]);
   set(".signature", "data-x", ["0.35"]);
-  set(".hero__lead, .hero__status, .hero__actions", "data-speed", ["0.08", "0.12", "0.16"]);
+  set(".hero__inner .hero__lead, .hero__status, .hero__actions", "data-speed", ["0.08", "0.12", "0.16"]);
   set(".feature__media img", "data-speed", ["0.07"]);                // l'image bouge dans son cadre
   set(".feature__title .split-mask", "data-x", ["-0.25", "0.25"]);   // titres en sens opposés
   set(".section__head .title-l, .chapter__label", "data-x", ["0.12", "-0.12"]);
@@ -199,7 +199,7 @@
 
   // Éléments « libres » : ils bougent en continu (fonds, bandeau, accroche qui
   // quitte l'écran). Tous les autres s'arrêtent net une fois à leur place.
-  all(".hero__bg, .hero__title .title-xl, .signature, .hero__lead, .hero__status, .hero__actions," +
+  all(".hero__bg, .hero__title .title-xl, .signature, .hero__inner .hero__lead, .hero__status, .hero__actions," +
       " .project-hero__img, .feature__media img, .marquee__row")
     .forEach(function (el) { el.setAttribute("data-free", ""); });
 
