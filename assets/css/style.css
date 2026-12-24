@@ -445,3 +445,4 @@ main { overflow-x: clip; }
 .illu--video { margin-top: 32px; }
 .illu-more { margin-top: 32px; }
 .illu-more .btn { white-space: normal; text-align: center; }
+.illu-note { margin-top: 16px; opacity: .7; }
