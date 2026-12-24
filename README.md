@@ -7,7 +7,7 @@ Site statique (HTML + CSS + un peu de JavaScript, sans outil de build), publié 
 ```
 index.html                 Accueil en français
 en/index.html              Accueil en anglais
-projets/<projet>/          Pages projet en français (looma, elixius, odyssea)
+projets/<projet>/          Pages projet en français (elixius, odyssea)
 en/projects/<projet>/      Pages projet en anglais
 assets/css/style.css       Toute la mise en forme (couleurs et polices en haut du fichier)
 assets/js/main.js          Choix de la langue + apparition des images au défilement
@@ -24,7 +24,7 @@ assets/img/                Images optimisées (version 1600 px + version "-800" 
 
 1. Préparer les images (JPG, environ 1600 px de large, moins de 300 Ko) nommées `projet-etape.jpg`, par ex. `nova-moodboard.jpg`, plus une version `nova-moodboard-800.jpg`.
 2. Les placer dans `assets/img/`.
-3. Copier le dossier `projets/looma/` en `projets/nova/` et `en/projects/looma/` en `en/projects/nova/`.
+3. Copier le dossier `projets/elixius/` en `projets/nova/` et `en/projects/elixius/` en `en/projects/nova/`.
 4. Remplacer textes, images, textes alternatifs (FR et EN) et la couleur `--project` en haut de la page.
 5. Mettre à jour le lien FR/EN de chaque page (il doit pointer vers la même page dans l'autre langue).
 6. Ajouter une carte du projet sur les deux accueils.
