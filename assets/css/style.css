@@ -443,3 +443,5 @@ main { overflow-x: clip; }
 @media (min-width: 640px) { .illu-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { .illu-grid { grid-template-columns: repeat(3, 1fr); } }
 .illu--video { margin-top: 32px; }
+.illu-more { margin-top: 32px; }
+.illu-more .btn { white-space: normal; text-align: center; }
