@@ -133,6 +133,35 @@
     dialog.showModal();
   });
 
+  /* =========================================================
+     Dessins en grand (page Illustrations)
+     Fermeture : bouton ×, clic n'importe où, touche Échap ou bouton « retour ».
+     ========================================================= */
+  var viewer = null;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest(".illu a[href$='.jpg']");
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (typeof HTMLDialogElement !== "function") return;
+    e.preventDefault();
+    if (!viewer) {
+      viewer = document.createElement("dialog");
+      viewer.className = "illu-viewer";
+      viewer.innerHTML = '<button class="illu-viewer__close" type="button" aria-label="' + T.close + '">×</button><img alt="">';
+      document.body.appendChild(viewer);
+      viewer.addEventListener("click", function () { viewer.close(); });
+      viewer.addEventListener("close", function () {
+        if (history.state && history.state.illu) history.back();
+      });
+      window.addEventListener("popstate", function () { if (viewer.open) viewer.close(); });
+    }
+    var img = viewer.querySelector("img");
+    img.src = a.href;
+    img.alt = a.querySelector("img").alt;
+    viewer.setAttribute("aria-label", img.alt);
+    history.pushState({ illu: true }, "");
+    viewer.showModal();
+  });
+
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
 
