@@ -7,7 +7,7 @@ Site statique (HTML + CSS + un peu de JavaScript, sans outil de build), publié 
 ```
 index.html                 Accueil en français
 en/index.html              Accueil en anglais
-projets/<projet>/          Pages projet en français (elixius, odyssea)
+projets/<projet>/          Pages projet en français (elixius, odyssea, posters)
 en/projects/<projet>/      Pages projet en anglais
 assets/css/style.css       Toute la mise en forme (couleurs et polices en haut du fichier)
 assets/js/main.js          Choix de la langue + apparition des images au défilement
